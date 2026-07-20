@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — SOCITA</title>
+<meta name="description" content="Contactez SOCITA pour le référencement JUS'MO, l'approvisionnement, un partenariat ou la presse. Ouollo, Sinématiali, région du Poro.">
+<link rel="canonical" href="https://socita.africa/contact">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+  <defs>
+    <pattern id="senoufo" width="48" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 21H48" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M0 1H48" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M12 3L20 11L12 19M36 3L28 11L36 19" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <rect x="2" y="8" width="6" height="6" fill="currentColor"/>
+      <rect x="40" y="8" width="6" height="6" fill="currentColor"/>
+    </pattern>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap barre">
+    <a class="marque" href="index.html">SOC<em>I</em>TA</a>
+    <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="entreprise.html">L'entreprise</a></li>
+        <li><a href="procede.html">Le procédé</a></li>
+        <li><a href="jusmo.html">JUS'MO</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="partenaires.html">Partenaires</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="heros heros--court">
+  <div class="wrap">
+    <p class="releve">Contact</p>
+    <h1 class="these">Parlons référencement, partenariat ou presse</h1>
+    <p class="contre">SOCITA répond aux demandes de distributeurs, d'approvisionneurs, de partenaires institutionnels et de journalistes.</p>
+  </div>
+  <svg class="frise frise--mangue" preserveAspectRatio="none" aria-hidden="true"><rect width="100%" height="100%" fill="url(#senoufo)"/></svg>
+</div>
+
+<section class="contact">
+  <div class="wrap duo">
+    <div class="monte">
+      <p class="etiquette">Coordonnées</p>
+      <h2>Ouollo, au cœur du Poro</h2>
+      <ul class="coord">
+        <li>
+          <span class="k">Siège social</span>
+          <span>Ouollo, S/P Sinématiali<br>Région du Poro, Côte d'Ivoire<br>BP 03 Sinématiali</span>
+        </li>
+        <li>
+          <span class="k">Téléphone</span>
+          <span>
+            <a href="tel:+2252733751694">(+225) 27 33 75 16 94</a><br>
+            <a href="tel:+2250700720072">(+225) 07 00 72 00 72</a>
+          </span>
+        </li>
+        <li>
+          <span class="k">E-mail</span>
+          <span><a href="mailto:info@socita.africa">info@socita.africa</a></span>
+        </li>
+        <li>
+          <span class="k">Coordonnées</span>
+          <span>9,583333° N · 5,383333° O</span>
+        </li>
+        <li>
+          <span class="k">RCCM</span>
+          <span>CI-KGO-012023-M-00200</span>
+        </li>
+        <li>
+          <span class="k">Directeur général</span>
+          <span>Silué Drissa Yénasso</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="monte">
+      <p class="etiquette">Formulaire</p>
+      <h2>Votre demande</h2>
+      <form id="formulaire" action="#" method="post" novalidate>
+        <div class="honeypot" aria-hidden="true">
+          <label for="website">Site web</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="champ">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required autocomplete="name">
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input type="tel" id="telephone" name="telephone" autocomplete="tel">
+        </div>
+        <div class="champ">
+          <label for="objet">Objet de la demande</label>
+          <select id="objet" name="objet" required>
+            <option value="">Choisir…</option>
+            <option value="referencement">Référencement / distribution JUS'MO</option>
+            <option value="approvisionnement">Approvisionnement en mangue</option>
+            <option value="partenariat">Partenariat institutionnel ou technique</option>
+            <option value="presse">Presse et médias</option>
+            <option value="autre">Autre</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--envoi">Envoyer la demande</button>
+        <p id="accuse" class="accuse" role="status">Votre message a bien été enregistré. Nous vous répondrons sous 48 heures ouvrées.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <svg class="frise frise--mangue" preserveAspectRatio="none" aria-hidden="true" style="margin-bottom:40px"><rect width="100%" height="100%" fill="url(#senoufo)"/></svg>
+  <div class="wrap">
+    <div class="pied">
+      <div>
+        <p style="font-family:var(--display);font-weight:800;font-size:20px;color:var(--coton);letter-spacing:-.02em">SOCITA</p>
+        <p style="margin-top:8px">Société Ivoirienne de Transformation Agricole</p>
+      </div>
+      <div>
+        <p style="color:var(--coton);margin-bottom:10px">Navigation</p>
+        <p><a href="entreprise.html">L'entreprise</a></p>
+        <p><a href="procede.html">Le procédé</a></p>
+        <p><a href="jusmo.html">JUS'MO</a></p>
+        <p><a href="impact.html">Impact</a></p>
+      </div>
+      <div>
+        <p style="color:var(--coton);margin-bottom:10px">Suivre JUS'MO</p>
+        <p><a href="https://facebook.com/jusmo.ci">Facebook</a></p>
+        <p><a href="#">Instagram</a></p>
+        <p><a href="#">TikTok</a></p>
+        <p><a href="#">LinkedIn</a></p>
+      </div>
+      <div>
+        <p style="color:var(--coton);margin-bottom:10px">Contact</p>
+        <p><a href="tel:+2252733751694">27 33 75 16 94</a></p>
+        <p><a href="tel:+2250700720072">07 00 72 00 72</a></p>
+        <p><a href="mailto:info@socita.africa">info@socita.africa</a></p>
+        <p>BP 03 Sinématiali</p>
+      </div>
+    </div>
+    <p class="legal">
+      SOCITA S.A. — Capital 10 000 000 FCFA (70 % État · 30 % Société Coopérative YEFOUNPINA) — RCCM CI-KGO-012023-M-00200 — Siège : Ouollo, S/P Sinématiali, région du Poro — Représentée par Silué Drissa Yénasso, Directeur Général.<br>
+      © 2026 SOCITA. Tous droits réservés. · Mentions légales · Politique de confidentialité
+    </p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
